@@ -83,12 +83,4 @@ The stopwatch keeps running if you switch to another mode. It counts up to 99:59
 | Set time / alarm | Next mode | + | - | Next / save |
 | Stopwatch | Next mode | Start / pause | Reset | - |
 
-## How to run it
 
-Import the `clock` folder into STM32CubeIDE, build it and flash it to the board.
-
-## What I would improve
-
-- Use queues or event flags instead of global variables shared between tasks
-- Use the 32.768 kHz LSE crystal for a more accurate RTC
-- Fix the LCD init sequence, because sometimes random characters show up after reset
